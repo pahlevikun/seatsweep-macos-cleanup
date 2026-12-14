@@ -1,9 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="seatsweep icon, cloud and key stay">
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="#F8F9FA" stroke="#DADCE0" stroke-width="6"/>
-  <g transform="translate(56, 56)">
-    <path d="M 204 100 C 168 100 144 130 158 154 C 128 162 122 198 152 214 C 170 254 228 244 244 210 C 282 210 298 174 274 152 C 280 116 238 94 204 100 Z" fill="#DDF3E8" stroke="#8FD4A8" stroke-width="12" stroke-linejoin="round"/>
-    <circle cx="204" cy="292" r="36" fill="#FFFFFF" stroke="#93B8F5" stroke-width="12"/>
-    <circle cx="204" cy="292" r="14" fill="#D6E8FF"/>
-    <path d="M 204 328 L 204 368 L 280 368 L 280 344" fill="none" stroke="#93B8F5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="seatsweep icon, cloud and key stay">
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqg5A8FD8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#74a1de"/><stop offset="1" stop-color="#4872ad"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg5A8FD8)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#f27b5c"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <path class="pop d3" d="M160 300 C 128 300, 118 268, 144 254 C 140 222, 182 210, 204 228 C 220 198, 272 196, 288 228 C 318 220, 344 242, 332 268 C 350 280, 340 306, 316 306 L160 306 Z" fill="#ffffff"/>
+      <circle class="pop d4" cx="256" cy="258" r="18" fill="#5A8FD8"/>
+      <path class="draw d4" d="M256 276 V300 H292" fill="none" stroke="#5A8FD8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" style="--l:65"/>
+    </g>
+    </g>
   </g>
 </svg>

@@ -1,5 +1,2 @@
-Platform pack — references/platform-icon-contracts.md
-  web/     favicon.ico, favicon-*.png, site.webmanifest, head-snippet.html
-  android/ chrome PNGs, mipmap-*, play-store-icon.png, adaptive-icon.xml
-  ios/     AppIcon.appiconset/, apple-touch-icon.png
-  platform-shape-preview.html
+Platform pack — see family-kit build_assets.py
+web/ favicons + manifest, android/ chrome PNGs + play icon, ios/ touch icons
