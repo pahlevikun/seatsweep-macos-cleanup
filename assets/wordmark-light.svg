@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="seatsweep icon, cloud and key stay wordmark">
+  <rect width="520" height="240" fill="#f0e7d6"/>
+  <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqg5A8FD8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e9f9"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg5A8FD8)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#d15a3e"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <path class="pop d3" d="M160 300 C 128 300, 118 268, 144 254 C 140 222, 182 210, 204 228 C 220 198, 272 196, 288 228 C 318 220, 344 242, 332 268 C 350 280, 340 306, 316 306 L160 306 Z" fill="#4a80cc"/>
+      <circle class="pop d4" cx="256" cy="258" r="18" fill="#dae5f8"/>
+      <path class="draw d4" d="M256 276 V300 H292" fill="none" stroke="#dae5f8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" style="--l:65"/>
+    </g>
+    </g>
+  </g></g>
+  <text class="word" x="168" y="112" font-family="system-ui,sans-serif" font-size="40" font-weight="650" fill="#1a1610">seatsweep</text>
+  <text class="tag" x="168" y="150" font-family="system-ui,sans-serif" font-size="15" fill="#7a6d57">This Mac account, minus the leftovers.</text>
+  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#dae5f8"/>
+</svg>
