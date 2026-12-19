@@ -1,16 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="seatsweep icon, cloud and key stay">
-  <defs><style>.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 4.6s cubic-bezier(.22,1,.36,1) infinite}.draw.d2{animation-delay:.25s}.draw.d3{animation-delay:.5s}.draw.d4{animation-delay:.75s}.pop{transform-box:fill-box;transform-origin:center;animation:pop 4.6s cubic-bezier(.34,1.56,.64,1) infinite}.pop.d2{animation-delay:.25s}.pop.d3{animation-delay:.5s}.pop.d4{animation-delay:.75s}@keyframes draw{0%{stroke-dashoffset:var(--l);opacity:1}40%{stroke-dashoffset:0}88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:var(--l);opacity:0}}@keyframes pop{0%,32%{transform:scale(0);opacity:0}48%{transform:scale(1.12);opacity:1}56%{transform:scale(1)}88%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
-  <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg5A8FD8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#57e0fb"/><stop offset="1" stop-color="#2cadc9"/></linearGradient></defs>
-    <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg5A8FD8)"/>
-    <clipPath id="plateclip106724"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip106724)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#A8C8F0" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="seatsweep icon, animated">
+<defs><style>
+.plate{transform-origin:256px 256px;animation:plate 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes plate{0%{transform:scale(.93);opacity:0}8%{transform:scale(1);opacity:1}92%{transform:scale(1);opacity:1}100%{transform:scale(.93);opacity:0}}
+.gate{animation:gate 5.2s ease-in-out infinite}
+@keyframes gate{0%,10%{opacity:0}16%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+
+.cld{transform-box:fill-box;transform-origin:center;animation:cld 5.2s cubic-bezier(.34,1.56,.64,1) infinite}
+@keyframes cld{0%,18%{transform:scale(.7);opacity:0}30%,88%{transform:scale(1);opacity:1}96%,100%{transform:scale(.7);opacity:0}}
+.hand{transform-origin:256px 276px;animation:hand 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes hand{0%,36%{transform:rotate(-120deg);opacity:0}44%{opacity:1}66%,88%{transform:rotate(0deg);opacity:1}96%,100%{transform:rotate(0deg);opacity:0}}
+.dot{transform-box:fill-box;transform-origin:center;animation:dot 5.2s ease-out infinite}
+@keyframes dot{0%,34%{opacity:0}42%,88%{opacity:1}96%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
+</style>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78E6FC"/><stop offset="1" stop-color="#298DA1"/></linearGradient></defs>
+<g class="plate"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/></g>
+<g class="gate"><g transform="translate(-23.2 -50.2) scale(1.201)">
+<g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
-      <path class="pop d3" d="M160 300 C 128 300, 118 268, 144 254 C 140 222, 182 210, 204 228 C 220 198, 272 196, 288 228 C 318 220, 344 242, 332 268 C 350 280, 340 306, 316 306 L160 306 Z" fill="#ffffff"/>
-      <circle class="pop d4" cx="256" cy="258" r="18" fill="#37d9fb"/>
-      <path class="draw d4" d="M256 276 V300 H292" fill="none" stroke="#37d9fb" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" style="--l:65"/>
+      <path class="cld" d="M160 300 C 128 300, 118 268, 144 254 C 140 222, 182 210, 204 228 C 220 198, 272 196, 288 228 C 318 220, 344 242, 332 268 C 350 280, 340 306, 316 306 L160 306 Z" fill="#ffffff"/>
+      <circle class="dot" cx="256" cy="258" r="18" fill="#5A8FD8"/>
+      <path class="hand" d="M256 276 V300 H292" fill="none" stroke="#5A8FD8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
     </g>
     </g>
-  </g>
+</g></g>
 </svg>
