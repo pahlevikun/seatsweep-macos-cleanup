@@ -1,0 +1,23 @@
+{
+  "product": "seatsweep",
+  "id": "seatsweep",
+  "selection": "B",
+  "tagline": "Clean up your Mac",
+  "workflow": [
+    "Scan",
+    "Review",
+    "Clean"
+  ],
+  "colors": [
+    "#87eeff",
+    "#289dc9",
+    "#18455c",
+    "#f1fcfa"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#244757",
+    "#142c39"
+  ]
+}
